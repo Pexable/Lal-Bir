@@ -2,11 +2,11 @@ import 'package:flame/game.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'data/levels.dart';
-import 'data/story_data.dart';
-import 'game/lal_bir_game.dart';
-import 'screens/hud.dart';
-import 'screens/menu_screens.dart';
+import 'levels.dart';
+import 'story_data.dart';
+import 'lal_bir_game.dart';
+import 'hud.dart';
+import 'menu_screens.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
