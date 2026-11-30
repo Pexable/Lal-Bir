@@ -20,7 +20,6 @@ class Player extends GBody with ContactCallbacks {
   @override
   Body createBody() {
     final b = mk(start.clone(), type: BodyType.dynamic, ad: 1.2);
-    b.bullet = true;
     b.createFixture(FixtureDef(CircleShape()..radius = r, density: 1.2, friction: 1.0, restitution: .05));
     return b;
   }

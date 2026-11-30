@@ -2,7 +2,7 @@ import 'dart:math';
 import 'dart:ui';
 import 'package:flame/components.dart' hide World;
 import 'package:flame/particles.dart';
-import 'package:flame_forge2d/flame_forge2d.dart';
+import 'package:flame_forge2d/flame_forge2d.dart' hide Particle;
 import 'package:flutter/foundation.dart';
 import 'enemy.dart';
 import 'objects.dart';
