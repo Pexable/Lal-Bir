@@ -1,4 +1,4 @@
-name: Build Android APK
+name: Build Lal Bir APK
 on:
   push:
     branches: [main, master]
@@ -9,31 +9,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
-      - name: Install dependencies
-        run: npm install
-      - name: Add Android platform if missing
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.24.5'
+          cache: true
+      - name: Generate Android platform files if missing
         run: |
-          if [ ! -d android ]; then npx cap add android; fi
-      - name: Force landscape orientation
+          if [ ! -d android ]; then
+            flutter create --platforms=android --org com.lalbir --project-name lal_bir .
+          fi
+      - name: App label + landscape lock
         run: |
           M=android/app/src/main/AndroidManifest.xml
-          grep -q screenOrientation $M || sed -i 's/<activity /<activity android:screenOrientation="sensorLandscape" /' $M
-      - name: Sync web assets
-        run: npx cap sync android
-      - name: Build debug APK
-        working-directory: android
-        run: |
-          chmod +x gradlew
-          ./gradlew assembleDebug
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
+          sed -i 's/android:label="[^"]*"/android:label="লাল বীর"/' $M
+          grep -q screenOrientation $M || sed -i 's/<activity/<activity android:screenOrientation="sensorLandscape"/' $M
+      - run: flutter pub get
+      - run: flutter build apk --release
+      - uses: actions/upload-artifact@v4
         with:
-          name: lal-bir-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          name: lal-bir-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
