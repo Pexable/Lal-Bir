@@ -1,0 +1,17 @@
+{
+  "name": "lal-bir",
+  "version": "1.0.0",
+  "private": true,
+  "description": "লাল বীর - offline 2D physics platformer (Capacitor Android)",
+  "scripts": {
+    "add:android": "cap add android",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

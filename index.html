@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>লাল বীর</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="hLives"></div><div id="hLevel"></div><div id="hStars"></div><div id="hKey"></div>
+  <div class="sp"></div>
+  <button class="mini" id="bMenu">☰</button>
+  <button class="mini" id="bRestart">⟳ রিস্টার্ট</button>
+  <button class="mini snd">🔊</button>
+</div>
+
+<div id="touch" class="hidden">
+  <div class="grp"><button id="tL">◀</button><button id="tR">▶</button></div>
+  <button id="tJ">▲</button>
+</div>
+
+<div id="title" class="screen">
+  <h1>লাল বীর</h1><div class="sub">Lal Bir</div>
+  <button class="big" id="bStart">খেলা শুরু</button>
+  <button class="big" id="bLevels">লেভেল নির্বাচন</button>
+  <button class="big snd">🔊 শব্দ চালু</button>
+</div>
+
+<div id="levels" class="screen hidden">
+  <h2>লেভেল নির্বাচন</h2><div id="grid"></div>
+  <button class="big" id="bBack">← ফিরে যান</button>
+</div>
+
+<div id="complete" class="screen hidden">
+  <h2>লেভেল সম্পন্ন! 🎉</h2><div id="cSum" style="font-size:26px"></div>
+  <button class="big" id="bNext">পরবর্তী লেভেল</button>
+  <button class="big" id="bAgain">আবার খেলুন</button>
+  <button class="big" id="bMenu2">মেনু</button>
+</div>
+
+<div id="over" class="screen hidden">
+  <h2>খেলা শেষ 💔</h2>
+  <button class="big" id="bRetry">আবার চেষ্টা</button>
+  <button class="big" id="bMenu3">মেনু</button>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
