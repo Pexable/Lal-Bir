@@ -1,7 +1,7 @@
 import 'dart:math';
 import 'dart:ui';
 import 'package:flame_forge2d/flame_forge2d.dart';
-import '../game/sfx.dart';
+import 'sfx.dart';
 import 'objects.dart';
 import 'player.dart';
 

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import '../data/levels.dart';
-import '../game/lal_bir_game.dart';
-import '../game/sfx.dart';
+import 'levels.dart';
+import 'lal_bir_game.dart';
+import 'sfx.dart';
 
 class _PadBtn extends StatelessWidget {
   const _PadBtn(this.label, this.down, this.up);

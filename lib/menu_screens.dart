@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import '../data/levels.dart';
-import '../data/story_data.dart';
-import '../game/sfx.dart';
+import 'levels.dart';
+import 'story_data.dart';
+import 'sfx.dart';
 
 const _bg = BoxDecoration(
     gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF1E3C72), Color(0xFF0A1230)]));

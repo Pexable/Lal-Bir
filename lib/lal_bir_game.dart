@@ -4,10 +4,10 @@ import 'package:flame/components.dart' hide World;
 import 'package:flame/particles.dart';
 import 'package:flame_forge2d/flame_forge2d.dart';
 import 'package:flutter/foundation.dart';
-import '../components/enemy.dart';
-import '../components/objects.dart';
-import '../components/player.dart';
-import '../data/levels.dart';
+import 'enemy.dart';
+import 'objects.dart';
+import 'player.dart';
+import 'levels.dart';
 import 'sfx.dart';
 
 class GameInput {

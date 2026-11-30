@@ -2,9 +2,9 @@ import 'dart:math';
 import 'dart:ui';
 import 'package:flame/components.dart' hide World;
 import 'package:flame_forge2d/flame_forge2d.dart';
-import '../data/levels.dart';
-import '../game/lal_bir_game.dart';
-import '../game/sfx.dart';
+import 'levels.dart';
+import 'lal_bir_game.dart';
+import 'sfx.dart';
 import 'player.dart';
 
 /// Base for every physics object: tiny helpers so subclasses stay short.
